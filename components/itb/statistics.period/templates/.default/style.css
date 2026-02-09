@@ -1,0 +1,61 @@
+.product-info-period .product-info-period__table {
+    width: 100%;
+    max-width: 100%;
+}
+
+
+.product-info-period{
+    position: fixed;
+    z-index: 1000;
+    bottom: 200px;
+    left: 0;
+    border: 1px solid #000;
+    background: #fff;
+}
+
+
+.product-info-period .product-info-period__day,
+.product-info-period .product-info-period__buyed,
+.product-info-period .product-info-period__store
+ {
+    padding: 5px;
+    line-height: 1;
+    font-weight: bold;
+    border: 1px solid #ddd;
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.product-info-period .product-info-period__day {
+    width: 85px;
+}
+
+.product-info-period .product-info-period__date-end,
+.product-info-period .product-info-period__date-start {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.product-info-period .product-info-period__label{
+    font-size: 11px;
+}
+
+.product-info-period .product-info-period__input{
+    width: 80px;
+    font-size: 13px;
+}
+
+.product-info-period .product-info-period__filter {
+    display: flex;
+    gap: 10px;
+    padding: 5px;
+}
+
+.product-info-period .product-info-period__btn {
+    width: 100%;
+    font-size: 13px;
+    background: #1295ca;
+    color: #fff;
+    border: 0;
+}
